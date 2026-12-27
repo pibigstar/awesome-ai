@@ -119,6 +119,7 @@
 | [Friday 智能写作](https://m.kuaixiebao.com/) | AI 辅助内容创作 |
 | [好说 AI](https://www.haoshuo.com/download) | AI 内容创作 App |
 | [原牛](https://mihoyonb.com/) | 一站式自媒体工具平台 |
+| [Sofia](https://www.sofia-post.com/en) | 根据商家照片起草社交媒体文案，支持审核后定时发布 |
 | [Langflow](https://www.langflow.org/) | 可视化 LLM 工作流搭建工具 |
 | [AgentGPT](https://agentgpt.reworkd.ai/) | 自主 AI Agent 在线运行平台 |
 | [Zapier AI Actions](https://actions.zapier.com/) | AI 驱动的自动化工作流 |
