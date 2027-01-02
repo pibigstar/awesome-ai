@@ -91,6 +91,7 @@
 |------|------|
 | [AI 生成视频（Google AI Studio）](https://aistudio.google.com/generate-video) | Google AI Studio 视频生成 |
 | [Kling AI](https://klingai.com/) | 可灵 AI，文生视频/图生视频 |
+| [GenPlenty](https://genplenty.com/) | 上传照片或生成首帧后用文字描述动作，生成视频前可查看预计积分消耗 |
 | [DomoAI](https://discord.com/channels/@me) | Discord 上的 AI 视频风格化工具 |
 | [33搜帧](https://fse.agilestudio.cn/) | 视频帧画面搜索引擎 |
 
